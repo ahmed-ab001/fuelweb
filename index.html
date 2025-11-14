@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fuel Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Fuel Calculator</h2>
+
+      <label>Distance (km)</label>
+      <input type="number" id="distance" placeholder="Enter distance in km" required />
+
+      <label>Mileage (km per litre)</label>
+      <input type="number" id="mileage" placeholder="Enter mileage" required/>
+
+      <label>Fuel Price (per litre)</label>
+      <input type="number" id="price" placeholder="Enter fuel price" required />
+
+      <button onclick="calculate()">Calculate</button>
+
+      <div class="result" id="resultBox">
+        <p>
+          <strong>Fuel Required:</strong> <span id="fuelReq">0</span> litres
+        </p>
+        <p><strong>Total Cost:</strong> ₹<span id="totalCost">0</span></p>
+        <p> NOTE : This is just an estimation real cost and fuel depends on factors like speed, traffic and type of road.</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
